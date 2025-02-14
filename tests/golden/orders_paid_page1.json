@@ -1,0 +1,575 @@
+{
+  "page": 1,
+  "page_size": 10,
+  "total": 18,
+  "orders": [
+    {
+      "id": 45,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-03T06:00:00",
+      "customer": {
+        "id": 1,
+        "name": "Ada Obi",
+        "tier": "gold",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00002",
+          "name": "Product 2",
+          "quantity": 1,
+          "unit_price_cents": 2000,
+          "line_total_cents": 2000
+        },
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 2,
+          "unit_price_cents": 3000,
+          "line_total_cents": 6000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 4000
+        },
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 4000
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-03T06:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-03T06:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-03T06:20:00"
+        }
+      ],
+      "subtotal_cents": 8000,
+      "paid_cents": 8000,
+      "balance_cents": 0
+    },
+    {
+      "id": 41,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-03T02:00:00",
+      "customer": {
+        "id": 3,
+        "name": "Mia Chen",
+        "tier": "platinum",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 1,
+          "unit_price_cents": 3000,
+          "line_total_cents": 3000
+        },
+        {
+          "sku": "SKU-00004",
+          "name": "Product 4",
+          "quantity": 2,
+          "unit_price_cents": 4000,
+          "line_total_cents": 8000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 11000
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-03T02:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-03T02:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-03T02:20:00"
+        }
+      ],
+      "subtotal_cents": 11000,
+      "paid_cents": 11000,
+      "balance_cents": 0
+    },
+    {
+      "id": 40,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-03T01:00:00",
+      "customer": {
+        "id": 2,
+        "name": "Tunde Bello",
+        "tier": "standard",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00002",
+          "name": "Product 2",
+          "quantity": 1,
+          "unit_price_cents": 2000,
+          "line_total_cents": 2000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 2000
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-03T01:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-03T01:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-03T01:20:00"
+        }
+      ],
+      "subtotal_cents": 2000,
+      "paid_cents": 2000,
+      "balance_cents": 0
+    },
+    {
+      "id": 36,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-02T21:00:00",
+      "customer": {
+        "id": 1,
+        "name": "Ada Obi",
+        "tier": "gold",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 1,
+          "unit_price_cents": 3000,
+          "line_total_cents": 3000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 1500
+        },
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 1500
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-02T21:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-02T21:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-02T21:20:00"
+        }
+      ],
+      "subtotal_cents": 3000,
+      "paid_cents": 3000,
+      "balance_cents": 0
+    },
+    {
+      "id": 35,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-02T20:00:00",
+      "customer": {
+        "id": 3,
+        "name": "Mia Chen",
+        "tier": "platinum",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00002",
+          "name": "Product 2",
+          "quantity": 1,
+          "unit_price_cents": 2000,
+          "line_total_cents": 2000
+        },
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 2,
+          "unit_price_cents": 3000,
+          "line_total_cents": 6000
+        },
+        {
+          "sku": "SKU-00004",
+          "name": "Product 4",
+          "quantity": 3,
+          "unit_price_cents": 4000,
+          "line_total_cents": 12000
+        },
+        {
+          "sku": "SKU-00005",
+          "name": "Product 5",
+          "quantity": 4,
+          "unit_price_cents": 5000,
+          "line_total_cents": 20000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 40000
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-02T20:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-02T20:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-02T20:20:00"
+        }
+      ],
+      "subtotal_cents": 40000,
+      "paid_cents": 40000,
+      "balance_cents": 0
+    },
+    {
+      "id": 31,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-02T16:00:00",
+      "customer": {
+        "id": 2,
+        "name": "Tunde Bello",
+        "tier": "standard",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 1,
+          "unit_price_cents": 3000,
+          "line_total_cents": 3000
+        },
+        {
+          "sku": "SKU-00004",
+          "name": "Product 4",
+          "quantity": 2,
+          "unit_price_cents": 4000,
+          "line_total_cents": 8000
+        },
+        {
+          "sku": "SKU-00005",
+          "name": "Product 5",
+          "quantity": 3,
+          "unit_price_cents": 5000,
+          "line_total_cents": 15000
+        },
+        {
+          "sku": "SKU-00001",
+          "name": "Product 1",
+          "quantity": 4,
+          "unit_price_cents": 1000,
+          "line_total_cents": 4000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 30000
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-02T16:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-02T16:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-02T16:20:00"
+        }
+      ],
+      "subtotal_cents": 30000,
+      "paid_cents": 30000,
+      "balance_cents": 0
+    },
+    {
+      "id": 30,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-02T15:00:00",
+      "customer": {
+        "id": 1,
+        "name": "Ada Obi",
+        "tier": "gold",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00002",
+          "name": "Product 2",
+          "quantity": 1,
+          "unit_price_cents": 2000,
+          "line_total_cents": 2000
+        },
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 2,
+          "unit_price_cents": 3000,
+          "line_total_cents": 6000
+        },
+        {
+          "sku": "SKU-00004",
+          "name": "Product 4",
+          "quantity": 3,
+          "unit_price_cents": 4000,
+          "line_total_cents": 12000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 10000
+        },
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 10000
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-02T15:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-02T15:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-02T15:20:00"
+        }
+      ],
+      "subtotal_cents": 20000,
+      "paid_cents": 20000,
+      "balance_cents": 0
+    },
+    {
+      "id": 26,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-02T11:00:00",
+      "customer": {
+        "id": 3,
+        "name": "Mia Chen",
+        "tier": "platinum",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 1,
+          "unit_price_cents": 3000,
+          "line_total_cents": 3000
+        },
+        {
+          "sku": "SKU-00004",
+          "name": "Product 4",
+          "quantity": 2,
+          "unit_price_cents": 4000,
+          "line_total_cents": 8000
+        },
+        {
+          "sku": "SKU-00005",
+          "name": "Product 5",
+          "quantity": 3,
+          "unit_price_cents": 5000,
+          "line_total_cents": 15000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 26000
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-02T11:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-02T11:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-02T11:20:00"
+        }
+      ],
+      "subtotal_cents": 26000,
+      "paid_cents": 26000,
+      "balance_cents": 0
+    },
+    {
+      "id": 25,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-02T10:00:00",
+      "customer": {
+        "id": 2,
+        "name": "Tunde Bello",
+        "tier": "standard",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00002",
+          "name": "Product 2",
+          "quantity": 1,
+          "unit_price_cents": 2000,
+          "line_total_cents": 2000
+        },
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 2,
+          "unit_price_cents": 3000,
+          "line_total_cents": 6000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 8000
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-02T10:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-02T10:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-02T10:20:00"
+        }
+      ],
+      "subtotal_cents": 8000,
+      "paid_cents": 8000,
+      "balance_cents": 0
+    },
+    {
+      "id": 21,
+      "status": "paid",
+      "currency": "USD",
+      "created_at": "2025-03-02T06:00:00",
+      "customer": {
+        "id": 1,
+        "name": "Ada Obi",
+        "tier": "gold",
+        "lifetime_orders": 15
+      },
+      "items": [
+        {
+          "sku": "SKU-00003",
+          "name": "Product 3",
+          "quantity": 1,
+          "unit_price_cents": 3000,
+          "line_total_cents": 3000
+        },
+        {
+          "sku": "SKU-00004",
+          "name": "Product 4",
+          "quantity": 2,
+          "unit_price_cents": 4000,
+          "line_total_cents": 8000
+        }
+      ],
+      "payments": [
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 5500
+        },
+        {
+          "method": "card",
+          "status": "captured",
+          "amount_cents": 5500
+        }
+      ],
+      "timeline": [
+        {
+          "kind": "created",
+          "at": "2025-03-02T06:00:00"
+        },
+        {
+          "kind": "payment_captured",
+          "at": "2025-03-02T06:10:00"
+        },
+        {
+          "kind": "invoice_sent",
+          "at": "2025-03-02T06:20:00"
+        }
+      ],
+      "subtotal_cents": 11000,
+      "paid_cents": 11000,
+      "balance_cents": 0
+    }
+  ]
+}
