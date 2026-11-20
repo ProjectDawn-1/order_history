@@ -1,7 +1,7 @@
 # Orders Service
 
 Internal FastAPI service behind the order history screen of the mobile app (v3.x) and the
-support dashboard. SQLAlchemy 2.x ORM, Alembic migrations, SQLite locally.
+support dashboard. SQLAlchemy 2.x ORM, Alembic migrations, SQLite locally. Requires Python 3.11+.
 
 ## Setup
 
