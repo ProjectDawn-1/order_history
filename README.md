@@ -25,3 +25,8 @@ SQL_ECHO=1 uvicorn app.main:app # log every SQL statement
 
 - PERF-88: `GET /orders` is slow on production-sized data. Mobile team SLO is p95 < 300 ms.
   The response shape is a contract with mobile v3.x and must not change.
+
+## Before merging
+
+- `pytest -q` must pass, including `tests/golden/` (mobile contract) and `tests/test_query_budget.py`.
+- Schema changes need an Alembic migration; `alembic check` must report no new operations.
