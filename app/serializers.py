@@ -1,7 +1,7 @@
 from app.models import Order
 
 
-def serialize_order(order: Order) -> dict:
+def serialize_order(order: Order, lifetime_orders: int) -> dict:
     items = [
         {
             "sku": item.product.sku,
@@ -25,7 +25,7 @@ def serialize_order(order: Order) -> dict:
             "name": order.customer.name,
             "tier": order.customer.tier,
             # Support team asked for this in ticket OPS-412 so agents can spot repeat buyers.
-            "lifetime_orders": len(order.customer.orders),
+            "lifetime_orders": lifetime_orders,
         },
         "items": items,
         "payments": [

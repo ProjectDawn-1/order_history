@@ -36,8 +36,8 @@ class Order(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime)
 
     customer: Mapped[Customer] = relationship(back_populates="orders")
-    items: Mapped[list["OrderItem"]] = relationship(back_populates="order")
-    payments: Mapped[list["Payment"]] = relationship(back_populates="order")
+    items: Mapped[list["OrderItem"]] = relationship(back_populates="order", order_by="OrderItem.id")
+    payments: Mapped[list["Payment"]] = relationship(back_populates="order", order_by="Payment.id")
     events: Mapped[list["OrderEvent"]] = relationship(back_populates="order", order_by="OrderEvent.id")
 
 
