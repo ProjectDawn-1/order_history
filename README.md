@@ -30,3 +30,8 @@ SQL_ECHO=1 uvicorn app.main:app # log every SQL statement
 
 - `pytest -q` must pass, including `tests/golden/` (mobile contract) and `tests/test_query_budget.py`.
 - Schema changes need an Alembic migration; `alembic check` must report no new operations.
+
+## Refunds (OPS-430)
+
+`POST /orders/{id}/refunds` with header `X-Admin-Token` and body `{"amount": 12.50, "reason": "..."}`
+issues a partial refund. Used by the support dashboard.
